@@ -283,6 +283,10 @@ Available tasks:
 - `deno task release:check v0.1.0` — verify a release tag against the package
   version
 
+The browser suite also defines the
+[Rush browser conformance boundary](tests/browser/RUSH_CONFORMANCE.md) between
+fast in-page interactions and trusted native automation.
+
 ## Publishing
 
 GitHub Actions verifies every pull request and push to `main`. Tags matching
